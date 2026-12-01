@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio de Eduardo Estefanía Ovejero — Estudiante de Ingeniería Informática (Mención en Computación) en CUNEF Universidad. IA, Machine Learning, NLP y Desarrollo Web." />
+  <meta name="theme-color" content="#f8fafc" />
+  <meta property="og:title" content="Eduardo Estefanía Ovejero — Portfolio" />
+  <meta property="og:description"
+    content="Ingeniería Informática (Computación) · IA, Machine Learning, NLP y Desarrollo Web Full-Stack." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://eduardoeo.github.io/" />
+  <title>Eduardo Estefanía Ovejero — Portfolio</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Outfit:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Saltar al contenido principal</a>
+
+  <!-- Static Top Navigation Bar (does not follow on scroll) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Eduardo Estefanía Ovejero">
+        <span class="brand-mark">EEO</span><span class="brand-dot">.</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+        <a href="#projects" data-i18n="nav.projects">Proyectos</a>
+        <a href="#education" data-i18n="nav.education">Educación</a>
+        <a href="#skills" data-i18n="nav.skills">Habilidades</a>
+        <a href="#contact" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" id="lang-toggle" class="control-btn lang-btn" aria-label="Cambiar idioma a inglés"
+          title="ES / EN">
+          <span class="lang-option" data-lang-indicator="es">ES</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-option" data-lang-indicator="en">EN</span>
+        </button>
+
+        <button type="button" id="theme-toggle" class="control-btn icon-btn" aria-label="Cambiar tema claro/oscuro">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path
+              d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41">
+            </path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" id="menu-toggle" class="control-btn icon-btn menu-btn" aria-label="Abrir menú"
+          aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" hidden aria-label="Menú móvil">
+      <div class="container mobile-nav-inner">
+        <a href="#projects" data-i18n="nav.projects">Proyectos</a>
+        <a href="#education" data-i18n="nav.education">Educación</a>
+        <a href="#skills" data-i18n="nav.skills">Habilidades</a>
+        <a href="#contact" data-i18n="nav.contact">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="top" class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <div class="hero-top">
+          <div class="hero-text">
+            <h1 class="hero-title">Eduardo Estefanía Ovejero</h1>
+
+            <p class="hero-subtitle" data-i18n="hero.subtitle">
+              Estudiante de último curso de Ingeniería Informática (Mención en Computación) en CUNEF Universidad. Apasionado
+              por la Inteligencia Artificial, el Procesamiento de Lenguaje Natural, el Machine Learning y el desarrollo web
+              full-stack.
+            </p>
+
+            <div class="hero-actions">
+              <a href="./cv.pdf" download="CV_Eduardo_Estefania_Ovejero.pdf" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span data-i18n="hero.downloadCv">Descargar CV (PDF)</span>
+              </a>
+
+              <a href="#projects" class="btn btn-secondary">
+                <span data-i18n="hero.viewProjects">Explorar proyectos</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+
+            <div class="hero-socials">
+              <a href="https://github.com/EduardoEO" target="_blank" rel="noopener noreferrer" class="social-link">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+
+              <a href="https://www.linkedin.com/in/eduardo-estefan%C3%ADa-ovejero-2418402ba/" target="_blank"
+                rel="noopener noreferrer" class="social-link">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM3 9h4v12H3V9zm7 0h3.8v1.64h.05c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.58c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95V21h-4V9z" />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+
+              <a href="mailto:eduardoestefaniao@gmail.com" class="social-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+                <span>eduardoestefaniao@gmail.com</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-photo-wrap">
+            <img
+              src="./foto.jpg"
+              alt="Eduardo Estefanía Ovejero"
+              class="hero-photo"
+              width="240"
+              height="290"
+              loading="eager"
+            />
+          </div>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-value">7,56 / 10</span>
+            <span class="stat-label" data-i18n="stats.gpa">Nota media · 180 ECTS</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">C1</span>
+            <span class="stat-label" data-i18n="stats.english">Inglés · Cambridge Advanced</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">7</span>
+            <span class="stat-label" data-i18n="stats.repos">Proyectos en GitHub</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value">Madrid</span>
+            <span class="stat-label" data-i18n="stats.location">Pozuelo de Alarcón, España</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow" data-i18n="projects.eyebrow">Portafolio técnico</p>
+            <h2 class="section-title" data-i18n="projects.title">Proyectos Destacados</h2>
+          </div>
+
+          <div class="filter-bar" role="tablist" aria-label="Filtrar proyectos por categoría">
+            <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true"
+              data-i18n="projects.filterAll">Todos</button>
+            <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false"
+              data-i18n="projects.filterAi">IA & ML</button>
+            <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false"
+              data-i18n="projects.filterWeb">Web</button>
+            <button type="button" class="filter-btn" data-filter="systems" role="tab" aria-selected="false"
+              data-i18n="projects.filterSystems">Sistemas</button>
+          </div>
+        </div>
+
+        <div id="projects-grid" class="projects-grid" aria-live="polite">
+          <!-- Rendered dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Background Section -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow" data-i18n="education.eyebrow">Trayectoria académica</p>
+            <h2 class="section-title" data-i18n="education.title">Educación y Formación</h2>
+          </div>
+        </div>
+
+        <div class="education-layout">
+          <div class="timeline">
+            <article class="timeline-item reveal">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date" data-i18n="education.degreeDate">2023 – Actualidad (previsto 2027)</span>
+                </div>
+                <h3 data-i18n="education.degreeTitle">Grado en Ingeniería Informática (Mención en Computación)</h3>
+                <p class="timeline-org">CUNEF Universidad — Escuela Politécnica Superior</p>
+                <p class="timeline-desc" data-i18n="education.degreeDesc">
+                  Nota media: 7,56 / 10 (180 ECTS superados). Destacando en Redes Neuronales (8,8), Aprendizaje
+                  Automático (8,7) y Computación Numérica (8,5).
+                </p>
+              </div>
+            </article>
+
+            <article class="timeline-item reveal">
+              <div class="timeline-dot" aria-hidden="true"></div>
+              <div class="timeline-card">
+                <div class="timeline-meta">
+                  <span class="timeline-date">2021 – 2023</span>
+                </div>
+                <h3 data-i18n="education.hsTitle">Bachillerato Tecnológico</h3>
+                <p class="timeline-org">Everest School Monteclaro</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="extras-stack">
+            <article class="extra-card reveal">
+              <h3 data-i18n="extras.languagesTitle">Idiomas</h3>
+              <ul class="clean-list">
+                <li>
+                  <strong data-i18n="extras.spanishLabel">Español:</strong>
+                  <span data-i18n="extras.spanishLevel">Nativo</span>
+                </li>
+                <li>
+                  <strong data-i18n="extras.englishLabel">Inglés:</strong>
+                  <span data-i18n="extras.englishLevel">C1 — Cambridge Advanced (CAE)</span>
+                </li>
+              </ul>
+            </article>
+
+            <article class="extra-card reveal">
+              <h3 data-i18n="extras.trainingTitle">Formación Complementaria</h3>
+              <ul class="clean-list">
+                <li data-i18n="extras.utad">
+                  <strong>Hacking School I y II</strong> (Ciberseguridad y Nuevas Tecnologías) — Universidad U-tad
+                  (2017).
+                </li>
+                <li data-i18n="extras.dublin">
+                  <strong>Estancias en el extranjero:</strong> Cursos intensivos de inglés en Dublín, Irlanda (Veranos
+                  2014–2016).
+                </li>
+              </ul>
+            </article>
+
+            <article class="extra-card reveal">
+              <h3 data-i18n="extras.volunteeringTitle">Voluntariado</h3>
+              <p class="extra-text" data-i18n="extras.volunteeringDesc">
+                Fundación Madrina (reparto de alimentos) y Fundación Gil Gayarre (apoyo social).
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow" data-i18n="skills.eyebrow">Stack tecnológico</p>
+            <h2 class="section-title" data-i18n="skills.title">Habilidades Técnicas</h2>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <h3 data-i18n="skills.languages">Lenguajes</h3>
+            <div class="tag-list">
+              <span class="skill-pill"><i class="devicon-python-plain colored" aria-hidden="true"></i>Python</span>
+              <span class="skill-pill"><i class="devicon-c-plain colored" aria-hidden="true"></i>C</span>
+              <span class="skill-pill"><i class="devicon-cplusplus-plain colored" aria-hidden="true"></i>C++</span>
+              <span class="skill-pill"><i class="devicon-java-plain colored" aria-hidden="true"></i>Java</span>
+              <span class="skill-pill"><i class="devicon-javascript-plain colored" aria-hidden="true"></i>JavaScript (ES6+)</span>
+              <span class="skill-pill"><i class="devicon-php-plain colored" aria-hidden="true"></i>PHP</span>
+              <span class="skill-pill"><i class="devicon-azuresqldatabase-plain colored" aria-hidden="true"></i>SQL</span>
+              <span class="skill-pill"><i class="devicon-html5-plain colored" aria-hidden="true"></i>HTML5</span>
+              <span class="skill-pill"><i class="devicon-css3-plain colored" aria-hidden="true"></i>CSS3</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3 data-i18n="skills.ai">IA y Datos</h3>
+            <div class="tag-list">
+              <span class="skill-pill"><i class="devicon-tensorflow-original colored" aria-hidden="true"></i>TensorFlow</span>
+              <span class="skill-pill"><i class="devicon-pytorch-original colored" aria-hidden="true"></i>PyTorch</span>
+              <span class="skill-pill">
+                <svg class="skill-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
+                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
+                </svg>
+                LangChain
+              </span>
+              <span class="skill-pill"><i class="devicon-scikitlearn-plain colored" aria-hidden="true"></i>Scikit-Learn</span>
+              <span class="skill-pill"><i class="devicon-pandas-plain colored" aria-hidden="true"></i>Pandas</span>
+              <span class="skill-pill"><i class="devicon-numpy-plain colored" aria-hidden="true"></i>NumPy</span>
+              <span class="skill-pill">
+                <svg class="skill-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                </svg>
+                NLTK
+              </span>
+              <span class="skill-pill">
+                <svg class="skill-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="5" cy="6" r="2"></circle>
+                  <circle cx="5" cy="18" r="2"></circle>
+                  <circle cx="12" cy="12" r="2"></circle>
+                  <circle cx="19" cy="6" r="2"></circle>
+                  <circle cx="19" cy="18" r="2"></circle>
+                  <path d="M7 7.5 10.5 10.5M7 16.5l3.5-3M13.5 10.5 17 7.5M13.5 13.5 17 16.5"></path>
+                </svg>
+                CNNs
+              </span>
+              <span class="skill-pill">
+                <svg class="skill-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                  <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                </svg>
+                Gymnasium
+              </span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3 data-i18n="skills.web">Web y Herramientas</h3>
+            <div class="tag-list">
+              <span class="skill-pill"><i class="devicon-react-original colored" aria-hidden="true"></i>React</span>
+              <span class="skill-pill"><i class="devicon-nodejs-plain colored" aria-hidden="true"></i>Node.js</span>
+              <span class="skill-pill"><i class="devicon-express-original" aria-hidden="true"></i>Express</span>
+              <span class="skill-pill"><i class="devicon-git-plain colored" aria-hidden="true"></i>Git</span>
+              <span class="skill-pill"><i class="devicon-docker-plain colored" aria-hidden="true"></i>Docker</span>
+              <span class="skill-pill"><i class="devicon-githubactions-plain colored" aria-hidden="true"></i>GitHub Actions</span>
+              <span class="skill-pill"><i class="devicon-postman-plain colored" aria-hidden="true"></i>Postman</span>
+              <span class="skill-pill"><i class="devicon-swagger-plain colored" aria-hidden="true"></i>Swagger / OpenAPI</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <h3 data-i18n="skills.db">Bases de Datos</h3>
+            <div class="tag-list">
+              <span class="skill-pill"><i class="devicon-mysql-original colored" aria-hidden="true"></i>MySQL</span>
+              <span class="skill-pill"><i class="devicon-oracle-original colored" aria-hidden="true"></i>Oracle</span>
+              <span class="skill-pill"><i class="devicon-microsoftsqlserver-plain colored" aria-hidden="true"></i>SQL Server</span>
+              <span class="skill-pill"><i class="devicon-mongodb-plain colored" aria-hidden="true"></i>MongoDB</span>
+              <span class="skill-pill"><i class="devicon-cassandra-plain colored" aria-hidden="true"></i>Cassandra</span>
+              <span class="skill-pill"><i class="devicon-neo4j-plain colored" aria-hidden="true"></i>Neo4j</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <p class="section-eyebrow" data-i18n="contact.eyebrow">Hablemos</p>
+            <h2 class="section-title" data-i18n="contact.title">Contacto</h2>
+            <p class="contact-desc" data-i18n="contact.desc">
+              ¿Quieres comentar un proyecto, colaborar o conectar profesionalmente? Escríbeme y hablamos.
+            </p>
+          </div>
+
+          <div class="contact-actions">
+            <div class="email-box">
+              <a href="mailto:eduardoestefaniao@gmail.com" class="email-address">eduardoestefaniao@gmail.com</a>
+              <button type="button" id="copy-email" class="btn btn-secondary btn-sm" data-i18n="contact.copy">Copiar
+                email</button>
+            </div>
+
+            <div class="contact-links">
+              <a href="https://www.linkedin.com/in/eduardo-estefan%C3%ADa-ovejero-2418402ba/" target="_blank"
+                rel="noopener noreferrer" class="btn btn-primary">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M4.98 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5zM3 9h4v12H3V9zm7 0h3.8v1.64h.05c.53-1 1.83-2.06 3.77-2.06 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.58c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95V21h-4V9z" />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://github.com/EduardoEO" target="_blank" rel="noopener noreferrer"
+                class="btn btn-secondary">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <a href="./cv.pdf" download="CV_Eduardo_Estefania_Ovejero.pdf" class="btn btn-secondary">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span data-i18n="contact.cv">CV (PDF)</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <p>© 2026 Eduardo Estefanía Ovejero</p>
+        <span class="footer-sep" aria-hidden="true">·</span>
+        <p class="last-updated">
+          <span data-i18n="footer.lastUpdated">Última actualización:</span>
+          <time id="last-updated-date" datetime="2026-12-01">1 dic 2026</time>
+        </p>
+      </div>
+      <a href="#top" class="back-top" data-i18n="footer.backTop">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+
+</html>
